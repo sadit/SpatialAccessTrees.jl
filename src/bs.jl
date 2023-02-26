@@ -50,7 +50,7 @@ function beamsearch(sat::Sat, root::UInt32, bsize::Int32, Δ::Float32, q, res::K
             cost += 1
             push_item!(res, IdWeight(c, d))
         
-            if sat.children[c] !== nothing && d <= Δ * maximum(res)
+            if sat.children[c] !== nothing && d <= Δ * covradius(res) + sat.cov[c]
                 push_item!(beam, IdWeight(c, d), sp)
             end
         end

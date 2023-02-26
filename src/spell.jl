@@ -63,7 +63,7 @@ function pruningsearchtree(sat::Sat, q, p::Integer, res::KnnResult, factor::Floa
         cost += 1
         push_item!(res, IdWeight(p, dqp))
 
-        if length(res) < maxlength(res) || dqp < factor * maximum(res) + sat.cov[p]
+        if dqp < factor * covradius(res) + sat.cov[p]
             cost += explore_node!(sat, q, sat.children[p], res, queue)
         end
     end
