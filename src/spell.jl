@@ -90,7 +90,7 @@ end=#
 
 function search(psat::PruningSat, q::T, res::KnnResult; pools=nothing) where T
     cost = pruningsearchtree(psat.sat, q, psat.sat.root, res, psat.pruning.factor)
-    (; res, cost)
+    SearchResult(res, cost)
 end
 
 

@@ -299,6 +299,6 @@ end
 
 function search(sat::Sat, q::T, res::KnnResult; pools=nothing) where T
     cost = searchtree(sat, q, sat.root, res)
-    (; res, cost)
+    SearchResult(res, cost)
 end
 

@@ -65,7 +65,7 @@ function beamsearchmultisat(satarr::Vector{SatType}, bsize::Int32, Δ::Float32, 
         end
     end
     
-    (; res, cost)
+    SearchResult(res, cost)
 end
 
 

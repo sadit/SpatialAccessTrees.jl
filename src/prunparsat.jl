@@ -80,5 +80,5 @@ function travelsat(psat::PrunParSat, i::Integer, res::KnnResult, c::PrunParSatCo
     q = database(psat, i)
     p = ith_par(psat.parents, i, c.depth)
     cost = pruningsearchtree(psat.sat, q, p, res, c.factor)
-    (; res, cost)
+    SearchResult(res, cost)
 end

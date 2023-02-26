@@ -56,7 +56,7 @@ function beamsearch(sat::Sat, root::UInt32, bsize::Int32, Δ::Float32, q, res::K
         end
     end
 
-    (; res, cost)
+    SearchResult(res, cost)
 end
 
 search(bs::BeamSearchSat, q, res::KnnResult; pools=nothing) = beamsearch(bs.sat, bs.sat.root, bs.bs.bsize, bs.bs.Δ, q, res)

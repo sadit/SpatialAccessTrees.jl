@@ -30,5 +30,5 @@ end
 
 function runconfig(config::PruningSatFactor, index::PruningSat, q, res::KnnResult, pools)
     cost = pruningsearchtree(index.sat, q, index.sat.root, res, config.factor)
-    (; res, cost)
+    SearchResult(res, cost)
 end
