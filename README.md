@@ -4,6 +4,14 @@
 
 # SpatialAccessTrees
 
+> [!WARNING]
+> **Deprecated.** This package has been absorbed into
+> [`SimilaritySearch.jl`](https://github.com/sadit/SimilaritySearch.jl) as its
+> `SpatialAccessTree` submodule (`Sat`, `PruningSat`, `BeamSearchSat`, `BeamSearchMultiSat`,
+> `PrunParSat`, `BeamSearchParSat`, and related utilities), updated to the current
+> `SimilaritySearch.jl` API. This repository is no longer maintained separately; please use
+> `SimilaritySearch.jl` directly (`using SimilaritySearch`) instead of this package.
+
 Spatial access trees are a family of metric trees having excellent performance on low and medium dimensional datasets. 
 
 This Julia package implements some of metric indexes based on the spatial access tree described in:
